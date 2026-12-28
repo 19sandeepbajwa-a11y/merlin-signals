@@ -1,2 +1,2 @@
 SECRET=8b72e68568e6424f
-TEST003,XAUUSD+,BUY,LIMIT,3400.00,3390.00,3430.00,0.50,2026.12.28 07:00,Merlin test signal - delete after verify
+# Merlin signal feed - no active signal (pipe verified 27 Dec 2026)
